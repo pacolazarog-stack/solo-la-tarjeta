@@ -3,7 +3,7 @@
   const root=new URL('./',script.src);
   for(const file of ['nmwp-en.js','nmwp-en-canonical.js','nmwp-start-fallback.js']){
     const locale=document.createElement('script');
-    locale.src=new URL(file,root).href;
+    locale.src=new URL(file+(file==='nmwp-start-fallback.js'?'?v=20261211-nmwp-start-2':''),root).href;
     locale.async=false;
     document.head.append(locale);
   }
